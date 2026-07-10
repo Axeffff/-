@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الدار الليبية للاستشارات الهندسية والعمارة | Aldar Al Libya</title>
+  <meta name="description" content="بيت الخبرة الوطنية لأكثر من أربعين عاماً. نصمم للمستقبل بروح الأصالة والمعايير الهندسية والمعمارية العالمية.">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Arch Decorative Background Pattern (Subtle) -->
+  <div class="arch-geometry-wrapper">
+    <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="arch-pattern" width="80" height="120" patternUnits="userSpaceOnUse">
+          <!-- Geometric minimal arches -->
+          <path d="M 10 120 L 10 40 A 30 30 0 0 1 70 40 L 70 120" fill="none" stroke="#1E3D4A" stroke-width="0.5" opacity="0.3" />
+          <path d="M 0 120 L 0 50 A 40 40 0 0 1 80 50 L 80 120" fill="none" stroke="#1E3D4A" stroke-width="0.5" opacity="0.1" />
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#arch-pattern)" />
+    </svg>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container" style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
+      <a href="#home" class="nav-logo" style="display: flex; align-items: center; gap: 15px;">
+        <img src="assets/logo.jpg" alt="Logo" class="logo-img" style="height: 45px; width: 45px; object-fit: cover;">
+        <div style="display: flex; flex-direction: column; align-items: flex-start;">
+          <span class="logo-main" id="nav-logo-text">الدار الليبية</span>
+          <span class="logo-sub" id="nav-logo-sub">للاستشارات الهندسية والعمارة</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#projects" data-nav="projects">المشاريع</a>
+        <a href="#about" data-nav="about">عن الدار</a>
+        <a href="#methodology" data-nav="methodology">منهجية العمل</a>
+        <a href="#services" data-nav="services">الخدمات</a>
+        <a href="#insights" data-nav="insights">رؤى وأفكار</a>
+        <a href="#contact" data-nav="contact">اتصل بنا</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" id="lang-toggle">EN</div>
+        <div class="menu-toggle" id="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Fullscreen Hamburger Menu Overlay -->
+  <div class="menu-overlay" id="menu-overlay">
+    <div class="menu-overlay-links">
+      <a href="#projects" data-nav="projects">المشاريع</a>
+      <a href="#about" data-nav="about">عن الدار</a>
+      <a href="#methodology" data-nav="methodology">منهجية العمل</a>
+      <a href="#services" data-nav="services">الخدمات</a>
+      <a href="#insights" data-nav="insights">رؤى وأفكار</a>
+      <a href="#contact" data-nav="contact">اتصل بنا</a>
+    </div>
+    <div class="menu-overlay-footer">
+      <span id="overlay-footer-address">طرابلس، ليبيا</span>
+      <span id="overlay-footer-phone">+218 21 000 0000</span>
+      <span>&copy; <span id="overlay-footer-copy">الدار الليبية. جميع الحقوق محفوظة</span></span>
+    </div>
+  </div>
+
+  <!-- MAIN VIEWS CONTAINER -->
+  <main id="main-content">
+
+    <!-- 1. HOME VIEW -->
+    <section id="home-view" class="router-view active-view">
+      <!-- Fullscreen Hero Carousel -->
+      <div class="hero-slider" id="hero-slider">
+        <!-- Dynamic slides inserted by JS -->
+        
+        <div class="hero-overlay-content">
+          <h1 class="hero-title" id="home-hero-title">بيت الخبرة الوطنية لأكثر من أربعين عاماً</h1>
+          <p class="hero-desc" id="home-hero-sub">نحوّل الرؤى إلى مشاريع معمارية وهندسية تصنع أثراً مستداماً.</p>
+          <a href="#projects" class="btn-editorial" id="home-hero-cta">استكشف المشاريع</a>
+        </div>
+
+        <div class="hero-nav">
+          <button class="hero-nav-btn" id="hero-prev" aria-label="Previous Project">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"/></svg>
+          </button>
+          <button class="hero-nav-btn" id="hero-next" aria-label="Next Project">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+
+        <div class="hero-indicator" id="hero-indicators">
+          <!-- Dynamic lines inserted by JS -->
+        </div>
+      </div>
+
+      <!-- Why Aldar (Four cards, no numbers) -->
+      <div class="section container">
+        <div class="swiss-grid">
+          <div class="section-label" id="label-why">لماذا الدار</div>
+          <div class="section-header-block">
+            <h2 class="display-2" id="why-title">لماذا الدار الليبية</h2>
+            <p class="section-desc" id="why-subtitle">نصمم للمستقبل بروح الأصالة والمعايير العالمية</p>
+          </div>
+          <div class="why-grid swiss-grid" id="why-cards-container">
+            <!-- Dynamic why-us cards inserted by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Projects (6 Editorial cards) -->
+      <div class="section container">
+        <div class="swiss-grid">
+          <div class="section-label" id="label-featured">المشاريع المميزة</div>
+          <div class="section-header-block">
+            <h2 class="display-2" id="featured-title">مشاريع نموذجية</h2>
+          </div>
+          <div class="editorial-grid" id="featured-projects-container">
+            <!-- Dynamic 6 project cards inserted by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PROJECTS VIEW -->
+    <section id="projects-view" class="router-view">
+      <div class="section container" style="padding-top: 150px;">
+        <div class="swiss-grid">
+          <div class="section-label" id="label-portfolio">محفظة المشاريع</div>
+          <div class="section-header-block">
+            <h1 class="display-1" id="portfolio-title">المشاريع</h1>
+            <p class="section-desc" id="portfolio-subtitle">روائع معمارية وهندسية تجسد التزامنا بالتميز</p>
+          </div>
+          
+          <!-- Category Filtering Bar -->
+          <div class="filter-bar" id="project-filter-bar">
+            <!-- Dynamic filter buttons inserted by JS -->
+          </div>
+
+          <div class="editorial-grid" id="projects-portfolio-container">
+            <!-- Dynamic filtered projects inserted by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROJECT DETAIL VIEW -->
+    <section id="project-detail-view" class="router-view">
+      <!-- Fullscreen Hero cover -->
+      <div class="project-detail-hero" id="detail-hero">
+        <img src="assets/hero_1.png" alt="Project Cover" id="detail-hero-img">
+        <div class="project-detail-header">
+          <h1 class="project-detail-title" id="detail-title">قصر العدالة والديوان الرئاسي</h1>
+          <span class="project-info-meta" id="detail-sector-banner">حكومي</span>
+        </div>
+      </div>
+
+      <!-- Content Grid -->
+      <div class="section container">
+        <div class="swiss-grid">
+          <!-- Back button -->
+          <div style="grid-column: span 12; margin-bottom: 2rem;">
+            <a href="#projects" class="btn-text" id="detail-back-btn">العودة للمشاريع</a>
+          </div>
+
+          <!-- Metadata table (Sidebar) -->
+          <div class="project-meta-grid" id="detail-meta">
+            <!-- Dynamic meta rows inserted by JS -->
+          </div>
+
+          <!-- Brief & Story -->
+          <div class="project-story-col" id="detail-story">
+            <!-- Dynamic brief, challenge, solution, construction details inserted by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-bleed/Split Gallery -->
+      <div class="project-gallery-section" id="detail-gallery">
+        <!-- Dynamic edge-to-edge gallery images inserted by JS -->
+      </div>
+
+      <!-- Related Projects -->
+      <div class="section container">
+        <div class="swiss-grid">
+          <div class="related-header">
+            <h3 class="display-2" id="detail-related-title" style="font-size: 1.8rem; margin-bottom: 0;">مشاريع مشابهة</h3>
+          </div>
+          <div class="related-grid" id="detail-related-container">
+            <!-- Dynamic 4 similar projects inserted by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ABOUT VIEW -->
+    <section id="about-view" class="router-view">
+      <!-- Story introduction -->
+      <div class="section container" style="padding-top: 150px;">
+        <div class="swiss-grid">
+          <div class="section-label" id="label-about">عن الدار</div>
+          <div class="section-header-block">
+            <h1 class="display-1" id="about-legacy-title">إرثنا وتاريخنا</h1>
+            <p class="section-desc" id="about-legacy-subtitle">مسيرتنا عبر الزمن في صياغة الفراغات وبناء الأثر</p>
+          </div>
+
+          <!-- Legacy Scroll timeline -->
+          <div class="timeline-container">
+            <div class="timeline-line">
+              <div class="timeline-progress" id="timeline-progress"></div>
+            </div>
+            <div id="legacy-timeline-container">
+              <!-- Dynamic timeline nodes inserted by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- Design Philosophy -->
+      <div class="section container">
+        <div class="swiss-grid">
+          <div class="section-label" id="label-philosophy">فلسفتنا</div>
+          <div class="section-header-block">
+            <h2 class="display-2" id="about-philosophy-title">فلسفة التصميم</h2>
+            <p class="section-desc" id="about-philosophy-subtitle">المبادئ التوجيهية التي تشكل فكرنا المعماري والهندسي</p>
+          </div>
+          <div class="philosophy-grid swiss-grid" id="about-philosophy-container">
+            <!-- Dynamic philosophy items inserted by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Leadership Team -->
+      <div class="section container">
+        <div class="swiss-grid">
+          <div class="section-label" id="label-team">فريقنا</div>
+          <div class="section-header-block">
+            <h2 class="display-2" id="about-team-title">فريق القيادة</h2>
+            <p class="section-desc" id="about-team-subtitle">نخبة من المهندسين يقودون مشاريعنا بشغف ودقة هائلة</p>
+          </div>
+          <div class="team-grid swiss-grid" id="about-team-container">
+            <!-- Dynamic leadership team cards inserted by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. METHODOLOGY VIEW -->
+    <section id="methodology-view" class="router-view">
+      <div class="section container" style="padding-top: 150px;">
+        <div class="swiss-grid">
+          <div class="section-label" id="label-methodology">منهجية العمل</div>
+          <div class="section-header-block">
+            <h1 class="display-1" id="methodology-title">منهجية العمل</h1>
+            <p class="section-desc" id="methodology-subtitle">مسار منضبط ومدروس لنقل الأفكار من مسودات الرسم إلى واقع ملموس</p>
+          </div>
+
+          <!-- Horizontal scrolling methodology steps -->
+          <div class="methodology-container" id="methodology-scroll-container">
+            <div class="methodology-track">
+              <div class="methodology-line"></div>
+              <div id="methodology-steps-container" style="display: flex;">
+                <!-- Dynamic methodology steps inserted by JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SERVICES VIEW -->
+    <section id="services-view" class="router-view">
+      <div class="section container" style="padding-top: 150px;">
+        <div class="swiss-grid">
+          <div class="section-label" id="label-services">خدماتنا</div>
+          <div class="section-header-block">
+            <h1 class="display-1" id="services-title">الخدمات الاستشارية</h1>
+            <p class="section-desc" id="services-subtitle">حلول استشارية وهندسية متكاملة تغطي كافة مراحل المشروع</p>
+          </div>
+
+          <!-- Services dynamic listing -->
+          <div class="services-list" id="services-rows-container">
+            <!-- Dynamic service rows inserted by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. INSIGHTS VIEW -->
+    <section id="insights-view" class="router-view">
+      <div class="section container" style="padding-top: 150px;">
+        <div class="swiss-grid">
+          <div class="section-label" id="label-insights">رؤى وأفكار</div>
+          <div class="section-header-block">
+            <h1 class="display-1" id="insights-title">رؤى وأفكار</h1>
+            <p class="section-desc" id="insights-subtitle">نشارككم دراساتنا ومقالاتنا حول عمارة المستقبل والتنمية العمرانية في ليبيا</p>
+          </div>
+
+          <!-- Magazine grid of cards -->
+          <div class="insights-grid swiss-grid" id="insights-cards-container">
+            <!-- Dynamic articles/insights cards inserted by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT VIEW -->
+    <section id="contact-view" class="router-view">
+      <div class="section container" style="padding-top: 150px;">
+        <div class="swiss-grid">
+          <div class="section-label" id="label-contact">اتصل بنا</div>
+          <div class="section-header-block">
+            <h1 class="display-1" id="contact-title">لنبدأ حواراً</h1>
+            <p class="section-desc" id="contact-subtitle">تواصل مع خبراء العمارة والهندسة لبدء مشروعك القادم</p>
+          </div>
+
+          <!-- Left column info & map -->
+          <div class="contact-info-col">
+            <div class="contact-info-item">
+              <h4 id="contact-info-label-office">المكتب الرئيسي</h4>
+              <p id="contact-info-address">طرابلس، ليبيا</p>
+            </div>
+            <div class="contact-info-item">
+              <h4 id="contact-info-label-phone">الهاتف</h4>
+              <p id="contact-info-phone">+218 21 000 0000</p>
+            </div>
+            <div class="contact-info-item">
+              <h4 id="contact-info-label-email">البريد الإلكتروني</h4>
+              <p id="contact-info-email">info@aldar.ly</p>
+            </div>
+            <div class="contact-info-item">
+              <h4 id="contact-info-label-hours">أوقات العمل</h4>
+              <p id="contact-info-hours">الأحد - الخميس | 8:30 ص - 3:30 م</p>
+            </div>
+
+            <!-- Styled Map Holder -->
+            <div class="contact-map">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107234.93664724036!2d13.109867018317765!3d32.88561129486259!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13a892b1a37c95e1%3A0x6b1cf70f03125e6e!2sTripoli!5e0!3m2!1sen!2sly!4v1783599000000!5m2!1sen!2sly" 
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Right column minimalist form -->
+          <div class="contact-form-col">
+            <h3 class="display-2" id="contact-form-header" style="font-size: 1.8rem;">رسالة جديدة</h3>
+            
+            <div class="form-success-msg" id="form-success">
+              تم إرسال رسالتك بنجاح. سيتواصل فريقنا معك قريباً.
+            </div>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-group">
+                <input type="text" id="form-name" class="form-input" placeholder="الاسم الكامل" required>
+                <div class="form-error" id="error-name">هذا الحقل مطلوب</div>
+              </div>
+              
+              <div class="form-group">
+                <input type="email" id="form-email" class="form-input" placeholder="البريد الإلكتروني" required>
+                <div class="form-error" id="error-email">يرجى إدخال بريد إلكتروني صحيح</div>
+              </div>
+              
+              <div class="form-group">
+                <input type="tel" id="form-phone" class="form-input" placeholder="رقم الهاتف">
+                <div class="form-error" id="error-phone">يرجى إدخال رقم هاتف صحيح</div>
+              </div>
+
+              <div class="form-group">
+                <input type="text" id="form-company" class="form-input" placeholder="الشركة / المؤسسة">
+              </div>
+
+              <div class="form-group">
+                <textarea id="form-message" class="form-input" rows="5" placeholder="تفاصيل مشروعك أو استفسارك..." required></textarea>
+                <div class="form-error" id="error-message">هذا الحقل مطلوب</div>
+              </div>
+
+              <button type="submit" class="btn-editorial btn-dark" id="form-submit-btn" style="align-self: flex-start;">إرسال الرسالة</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Persistent Editorial Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo-col" style="display: flex; align-items: center; gap: 20px;">
+          <img src="assets/logo.jpg" alt="Logo" class="logo-img" style="height: 60px; width: 60px; object-fit: cover; border: 1px solid #333333;">
+          <div style="display: flex; flex-direction: column;">
+            <div class="logo-main" id="footer-logo-text">الدار الليبية</div>
+            <div class="logo-sub" id="footer-logo-sub">للاستشارات الهندسية والعمارة</div>
+          </div>
+        </div>
+        
+        <div class="footer-nav-col">
+          <h4 class="footer-nav-title" id="footer-label-links">خريطة الموقع</h4>
+          <div class="footer-nav-links">
+            <a href="#projects">المشاريع</a>
+            <a href="#about">عن الدار</a>
+            <a href="#methodology">منهجية العمل</a>
+            <a href="#services">الخدمات</a>
+            <a href="#insights">رؤى وأفكار</a>
+            <a href="#contact">اتصل بنا</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-col">
+          <h4 class="footer-nav-title" id="footer-label-contact">تواصل معنا</h4>
+          <div class="footer-nav-links">
+            <span id="footer-address" style="color: #888888; font-size: 0.95rem;">طرابلس، ليبيا</span>
+            <span id="footer-phone" style="color: #888888; font-size: 0.95rem;">+218 21 000 0000</span>
+            <span id="footer-email" style="color: #888888; font-size: 0.95rem;">info@aldar.ly</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-copy">الدار الليبية. جميع الحقوق محفوظة</span></span>
+        <span id="footer-credit">بنيت بامتياز ودقة معمارية</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- App scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تفاصيل المشروع | Aldar Al Libya</title>
+  <meta name="description" content="تفاصيل المشروع الهندسي والمعماري من الدار الليبية للاستشارات الهندسية والعمارة.">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container" style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
+      <a href="index.html#home" class="nav-logo" style="display: flex; align-items: center; gap: 15px;">
+        <img src="assets/logo.jpg" alt="Logo" class="logo-img" style="height: 45px; width: 45px; object-fit: cover;">
+        <div style="display: flex; flex-direction: column; align-items: flex-start;">
+          <span class="logo-main" id="nav-logo-text">الدار الليبية</span>
+          <span class="logo-sub" id="nav-logo-sub">للاستشارات الهندسية والعمارة</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html#projects">المشاريع</a>
+        <a href="index.html#about">عن الدار</a>
+        <a href="index.html#methodology">منهجية العمل</a>
+        <a href="index.html#services">الخدمات</a>
+        <a href="index.html#insights">رؤى وأفكار</a>
+        <a href="index.html#contact">اتصل بنا</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" id="lang-toggle">EN</div>
+        <!-- Hamburger Menu is simple link back to main page or a close button for project view -->
+        <a href="index.html#projects" class="lang-switch" id="back-home-btn" style="border: 1px solid var(--color-border);">محفظة المشاريع</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN PROJECT CONTENT -->
+  <main id="main-content">
+    <section id="project-detail-view" class="active-view" style="display: block; opacity: 1;">
+      
+      <!-- Fullscreen Hero Cover -->
+      <div class="project-detail-hero" id="detail-hero">
+        <img src="" alt="Project Cover" id="detail-hero-img">
+        <div class="project-detail-header">
+          <h1 class="project-detail-title" id="detail-title">جاري تحميل المشروع...</h1>
+          <span class="project-info-meta" id="detail-sector-banner">...</span>
+        </div>
+      </div>
+
+      <!-- Content Grid -->
+      <div class="section container">
+        <div class="swiss-grid">
+          <!-- Back Link -->
+          <div style="grid-column: span 12; margin-bottom: 2rem;">
+            <a href="index.html#projects" class="btn-text" id="detail-back-btn">العودة للمشاريع</a>
+          </div>
+
+          <!-- Metadata table (Sidebar) -->
+          <div class="project-meta-grid" id="detail-meta">
+            <!-- Dynamic metadata loaded by JS -->
+          </div>
+
+          <!-- Brief & Design Stories -->
+          <div class="project-story-col" id="detail-story">
+            <!-- Dynamic story blocks loaded by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Edge-to-Edge Gallery -->
+      <div class="project-gallery-section" id="detail-gallery">
+        <!-- Dynamic images loaded by JS -->
+      </div>
+
+      <!-- Related Projects Recommendation -->
+      <div class="section container">
+        <div class="swiss-grid">
+          <div class="related-header">
+            <h3 class="display-2" id="detail-related-title" style="font-size: 1.8rem; margin-bottom: 0;">مشاريع مشابهة</h3>
+          </div>
+          <div class="related-grid" id="detail-related-container">
+            <!-- Dynamic related cards loaded by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Persistent Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo-col" style="display: flex; align-items: center; gap: 20px;">
+          <img src="assets/logo.jpg" alt="Logo" class="logo-img" style="height: 60px; width: 60px; object-fit: cover; border: 1px solid #333333;">
+          <div style="display: flex; flex-direction: column;">
+            <div class="logo-main" id="footer-logo-text">الدار الليبية</div>
+            <div class="logo-sub" id="footer-logo-sub">للاستشارات الهندسية والعمارة</div>
+          </div>
+        </div>
+        
+        <div class="footer-nav-col">
+          <h4 class="footer-nav-title" id="footer-label-links">خريطة الموقع</h4>
+          <div class="footer-nav-links">
+            <a href="index.html#projects">المشاريع</a>
+            <a href="index.html#about">عن الدار</a>
+            <a href="index.html#methodology">منهجية العمل</a>
+            <a href="index.html#services">الخدمات</a>
+            <a href="index.html#insights">رؤى وأفكار</a>
+            <a href="index.html#contact">اتصل بنا</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-col">
+          <h4 class="footer-nav-title" id="footer-label-contact">تواصل معنا</h4>
+          <div class="footer-nav-links">
+            <span id="footer-address" style="color: #888888; font-size: 0.95rem;">طرابلس، ليبيا</span>
+            <span id="footer-phone" style="color: #888888; font-size: 0.95rem;">+218 21 000 0000</span>
+            <span id="footer-email" style="color: #888888; font-size: 0.95rem;">info@aldar.ly</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-copy">الدار الليبية. جميع الحقوق محفوظة</span></span>
+        <span id="footer-credit">بنيت بامتياز ودقة معمارية</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="project.js"></script>
+</body>
+</html>
